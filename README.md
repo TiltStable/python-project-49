@@ -9,20 +9,59 @@
 
 ## Стек
 
-- Python
+- Python 3.10+, [uv](https://docs.astral.sh/uv/) как менеджер пакетов
+- [prompt](https://pypi.org/project/prompt/) для ввода пользователя
+- pytest (тесты), ruff (линтер), Makefile (команды)
 
 ## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
 
 ```bash
 git clone https://github.com/TiltStable/python-project-49.git
 cd python-project-49
+make install
 ```
+
+`make install` выполняет `uv sync`: создаёт виртуальное окружение и
+устанавливает пакет вместе с зависимостями. Нужен установленный
+[uv](https://docs.astral.sh/uv/getting-started/installation/) и Python 3.10+.
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+После установки пакета доступна команда приветствия:
+
+```bash
+brain-games
+```
+
+Первая игра — «Проверка на чётность». Пользователю показывается случайное
+число; нужно ответить `yes`, если оно чётное, или `no`, если нечётное.
+Три верных ответа подряд — победа, любой неверный или некорректный ввод
+завершает игру.
+
+```bash
+brain-even
+```
+
+Пример игрового сеанса:
+
+```text
+Welcome to the Brain Games!
+May I have your name? Sam
+Hello, Sam!
+Answer "yes" if the number is even, otherwise answer "no".
+Question: 15
+Your answer: no
+Correct!
+Question: 6
+Your answer: yes
+Correct!
+Question: 7
+Your answer: no
+Correct!
+Congratulations, Sam!
+```
+
+<!-- TODO: встроить аскинему с установкой пакета, победой и поражением -->
 
 ---
 

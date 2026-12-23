@@ -7,5 +7,10 @@ select = ["E", "F", "I", "C90", "UP", "B", "S", "FURB", "RUF"]
 [lint.per-file-ignores]
 # Unused imports are acceptable in init modules
 "__init__.py" = ["unused-import"]
-# assert is fine in pytest tests
-"tests/**" = ["assert"]
+# assert is fine in pytest tests, and subprocess is used deliberately
+# for the import-without-output test
+"tests/**" = ["assert", "suspicious-subprocess-import"]
+# Game scripts use random for gameplay, not for cryptography
+"**/brain_games/scripts/**" = [
+    "suspicious-non-cryptographic-random-usage",
+]
