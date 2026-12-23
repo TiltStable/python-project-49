@@ -1,0 +1,11 @@
+line-length = 80
+
+[lint]
+preview = true
+select = ["E", "F", "I", "C90", "UP", "B", "S", "FURB", "RUF"]
+
+[lint.per-file-ignores]
+# Unused imports are acceptable in init modules
+"__init__.py" = ["unused-import"]
+# assert is fine in pytest tests
+"tests/**" = ["assert"]
