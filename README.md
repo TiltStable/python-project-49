@@ -13,6 +13,13 @@
 - [prompt](https://pypi.org/project/prompt/) для ввода пользователя
 - pytest (тесты), ruff (линтер), Makefile (команды)
 
+## Требования
+
+- Python 3.10+
+- [uv](https://docs.astral.sh/uv/getting-started/installation/)
+- make (на Windows доступен через WSL; без make те же команды можно
+  выполнить напрямую через uv — см. ниже)
+
 ## Установка
 
 ```bash
@@ -22,8 +29,26 @@ make install
 ```
 
 `make install` выполняет `uv sync`: создаёт виртуальное окружение и
-устанавливает пакет вместе с зависимостями. Нужен установленный
-[uv](https://docs.astral.sh/uv/getting-started/installation/) и Python 3.10+.
+устанавливает пакет вместе с зависимостями.
+
+Чтобы команды `brain-games`, `brain-even`, `brain-calc`, `brain-gcd`,
+`brain-progression`, `brain-prime` были доступны в терминале напрямую
+(без `uv run`), соберите и установите пакет в систему:
+
+```bash
+make build
+make package-install
+```
+
+`make package-install` выполняет `uv tool install dist/*.whl`.
+
+Без make те же шаги выполняются напрямую:
+
+```bash
+uv sync
+uv build
+uv tool install dist/*.whl
+```
 
 ## Использование
 
