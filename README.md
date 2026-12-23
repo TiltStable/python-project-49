@@ -61,7 +61,32 @@ Correct!
 Congratulations, Sam!
 ```
 
-<!-- TODO: встроить аскинему с установкой пакета, победой и поражением -->
+Игра «Калькулятор». Пользователю показывается случайное выражение из
+чисел 1-100 со случайной операцией `+`, `-` или `*`; нужно вычислить
+результат. Три верных ответа подряд — победа.
+
+```bash
+brain-calc
+```
+
+Пример игрового сеанса:
+
+```text
+Welcome to the Brain Games!
+May I have your name? Sam
+Hello, Sam!
+What is the result of the expression?
+Question: 4 + 10
+Your answer: 14
+Correct!
+Question: 25 - 11
+Your answer: 14
+Correct!
+Question: 25 * 7
+Your answer: 175
+Correct!
+Congratulations, Sam!
+```
 
 ---
 

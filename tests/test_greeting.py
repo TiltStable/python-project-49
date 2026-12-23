@@ -5,6 +5,11 @@ from brain_games.cli import welcome_user
 from brain_games.scripts.brain_games import main
 
 
+def test_welcome_user_returns_name(monkeypatch, fake_input):
+    monkeypatch.setattr("builtins.input", fake_input(["Bill"]))
+    assert welcome_user() == "Bill"
+
+
 def test_welcome_user_greets_by_name(monkeypatch, fake_input, capsys):
     monkeypatch.setattr("builtins.input", fake_input(["John"]))
     welcome_user()
