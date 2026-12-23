@@ -88,6 +88,33 @@ Correct!
 Congratulations, Sam!
 ```
 
+Игра «НОД» (наибольший общий делитель). Пользователю показываются два
+случайных числа; нужно ввести их наибольший общий делитель. Три верных
+ответа подряд — победа.
+
+```bash
+brain-gcd
+```
+
+Пример игрового сеанса:
+
+```text
+Welcome to the Brain Games!
+May I have your name? Sam
+Hello, Sam!
+Find the greatest common divisor of given numbers.
+Question: 25 50
+Your answer: 25
+Correct!
+Question: 100 52
+Your answer: 4
+Correct!
+Question: 3 9
+Your answer: 3
+Correct!
+Congratulations, Sam!
+```
+
 ---
 
 <details>
