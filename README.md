@@ -142,6 +142,33 @@ Correct!
 Congratulations, Sam!
 ```
 
+Игра «Простое ли число?». Пользователю показывается случайное число;
+нужно ответить `yes`, если оно простое, или `no`, если нет. Три верных
+ответа подряд — победа.
+
+```bash
+brain-prime
+```
+
+Пример игрового сеанса:
+
+```text
+Welcome to the Brain Games!
+May I have your name? Sam
+Hello, Sam!
+Answer "yes" if given number is prime. Otherwise answer "no".
+Question: 7
+Your answer: yes
+Correct!
+Question: 49
+Your answer: no
+Correct!
+Question: 97
+Your answer: yes
+Correct!
+Congratulations, Sam!
+```
+
 ---
 
 <details>
